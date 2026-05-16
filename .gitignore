@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local files
+*.lock
+*.local.json
+
+# Client build
+client/dist/
+
+# Partial downloads
+*.partial
+
+# Model files (large)
+*.pt
+*.pth
+
+# Training outputs
+datasets/
+runs/
+
+# Documentation files to clean up
+2025-*.md
+2026-01-*.md
+2026-02-*.md
+2026-03-*.md
+YOLO训练报告.md
+初稿.md
+requests.txt
+
+# Spec docs
+.kiro/
+.trae/
+spec-kit/

@@ -1,0 +1,106 @@
+{
+  "mcpServers": {
+    "context7": {
+      "command": "npx",
+      "args": ["-y", "@upstash/context7-mcp"]
+    },
+    "linkup": {
+      "command": "npx",
+      "args": ["-y", "@linkup/mcp-server"]
+    },
+    "github": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-github"]
+    },
+    "clay": {
+      "command": "npx",
+      "args": ["-y", "@clay-inc/clay-mcp"]
+    },
+    "browserbase": {
+      "command": "npx",
+      "args": ["-y", "@browserbasehq/mcp-browserbase"]
+    },
+    "microsoft-learn": {
+      "command": "npx",
+      "args": ["-y", "@microsoft/learn-mcp"]
+    },
+    "scrapegraph": {
+      "command": "npx",
+      "args": ["-y", "@scrapegraphai/scrapegraph-mcp"]
+    },
+    "semantic-scholar": {
+      "command": "npx",
+      "args": ["-y", "@hamid-vakilzadeh/mcpsemanticscholar"]
+    },
+    "paper-search": {
+      "command": "npx",
+      "args": ["-y", "@adamamer20/paper-search-mcp-openai"]
+    },
+    "perplexity-search": {
+      "command": "npx",
+      "args": ["-y", "@arjunkmrm/perplexity-search"]
+    },
+    "excel": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-excel"]
+    },
+    "akshare": {
+      "command": "npx",
+      "args": ["-y", "@zwldarren/akshare-one-mcp"]
+    },
+    "china-stock": {
+      "command": "npx",
+      "args": ["-y", "@xinkuang/china-stock-mcp"]
+    },
+    "thoughtbox": {
+      "command": "npx",
+      "args": ["-y", "@kastalien-research/thoughtbox"]
+    },
+    "vibe-check": {
+      "command": "npx",
+      "args": ["-y", "@pv-bhat/vibe-check-mcp-server"]
+    },
+    "confluence": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-confluence"]
+    },
+    "exa": {
+      "command": "npx",
+      "args": ["-y", "@exa/mcp-server"]
+    },
+    "slack": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-slack"]
+    },
+    "together-computer": {
+      "command": "npx",
+      "args": ["-y", "@togethercomputer/mcp-server-tci"]
+    },
+    "codeinterpreter": {
+      "command": "npx",
+      "args": ["-y", "@e2b/mcp-server"]
+    },
+    "ref-tools": {
+      "command": "npx",
+      "args": ["-y", "@ref-tools/ref-tools-mcp"]
+    },
+    "firecrawl": {
+      "command": "npx",
+      "args": ["-y", "@mcp-firecrawl/mcp-firecrawl"],
+      "env": {
+        "FIRECRAWL_API_KEY": ""
+      }
+    },
+    "playwright": {
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp"]
+    },
+    "tavily": {
+      "command": "npx",
+      "args": ["-y", "tavily-mcp"],
+      "env": {
+        "TAVILY_API_KEY": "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"
+      }
+    }
+  }
+}

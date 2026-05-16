@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "web-search": {
+      "source": "tool-belt/skills",
+      "sourceType": "github",
+      "computedHash": "d60fbbc549ae0fb115050947f424e9219a14f0061d39e52ebbceea5c28fd7d8b"
+    }
+  }
+}
