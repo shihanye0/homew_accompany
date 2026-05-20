@@ -1,0 +1,4 @@
+# file: E:\homework_accompany\client\src\core\status_aggregator.py
+# hypothesis_version: 6.141.1
+
+[0.0, 'active', 'alert_events', 'average_focus', 'camera_status', 'duration', 'event_type', 'events', 'focus_score', 'focus_scores', 'history', 'is_alert', 'low', 'posture', 'posture_status', 'posture_statuses', 'realtime', 'severity', 'status_text', 'timestamp', 'type', 'unknown', '正常']

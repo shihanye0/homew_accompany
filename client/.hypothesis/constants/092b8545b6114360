@@ -1,0 +1,4 @@
+# file: E:\homework_accompany\client\src\utils\performance_monitor.py
+# hypothesis_version: 6.141.1
+
+[0.0, 5.0, 16.67, 33.33, 100, 150, 200, 1000, 1024, 'inf']

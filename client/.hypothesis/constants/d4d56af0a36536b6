@@ -1,0 +1,4 @@
+# file: E:\homework_accompany\client\src\ui\animations\animation_manager.py
+# hypothesis_version: 6.141.1
+
+[b'geometry', b'opacity', 0.0, 0.05, 0.5, 1.0, 100, 300, 400, 'InBack', 'InBounce', 'InCubic', 'InElastic', 'InOutBack', 'InOutBounce', 'InOutCubic', 'InOutElastic', 'InOutQuad', 'InOutQuart', 'InQuad', 'InQuart', 'Linear', 'OutBack', 'OutBounce', 'OutCubic', 'OutElastic', 'OutQuad', 'OutQuart']

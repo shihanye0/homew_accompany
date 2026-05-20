@@ -1,0 +1,4 @@
+# file: E:\homework_accompany\client\src\api\..\alerts\tts_engine.py
+# hypothesis_version: 6.141.1
+
+[0.0, 0.8, 1.0, 150, 300, '\n测试朗读...', '\n等待朗读完成...', '=', 'TTS引擎测试', '__main__', 'chinese', 'huihui', 'id', 'languages', 'mandarin', 'name', 'pyttsx3未安装，语音提醒功能不可用', 'rate', 'voice', 'voices', 'volume', 'yaoyao', '✓ TTS引擎初始化成功', '✓ 测试完成', '✗ TTS引擎不可用', '未找到中文语音，使用默认语音']

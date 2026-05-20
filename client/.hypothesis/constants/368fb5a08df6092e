@@ -1,0 +1,4 @@
+# file: E:\homework_accompany\client\src\data\data_exporter.py
+# hypothesis_version: 6.141.1
+
+['ID', 'avg_focus', 'count', 'date', 'duration', 'end_date', 'end_time', 'event_count', 'focus_count', 'focus_score', 'id', 'local_session_id', 'max_focus', 'min_focus', 'openpyxl', 'server_session_id', 'session_count', 'start_date', 'start_time', 'status', 'total_duration', 'utf-8-sig', 'w', '专注度', '专注度记录', '严重程度', '事件类型', '会话ID', '会话数', '元数据', '学习会话', '平均专注度', '开始时间', '总时长(秒)', '持续时长', '日期', '时长(秒)', '时间戳', '最低专注度', '最高专注度', '服务器会话ID', '本地会话ID', '没有找到符合条件的会话数据', '没有找到符合条件的数据', '没有找到统计数据', '状态', '结束时间', '行为事件']

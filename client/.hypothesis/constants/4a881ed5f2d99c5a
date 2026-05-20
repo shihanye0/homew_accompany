@@ -1,0 +1,4 @@
+# file: E:\homework_accompany\client\src\core\focus_analyzer.py
+# hypothesis_version: 6.141.1
+
+[0.0, 1.0, 100.0, ', ', 'alert_counters', 'average_focus', 'current_posture', 'focus_good_time', 'focus_level', 'focus_score', 'focus_total_time', 'focus_trend', 'good_duration', 'posture_distribution', 'realtime_focus', 'score', 'timestamp', 'total_duration', 'window_size', '优秀', '向右张望', '向左张望', '正常', '离座', '良好', '趴桌', '需改进']

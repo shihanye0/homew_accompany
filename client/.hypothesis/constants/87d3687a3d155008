@@ -1,0 +1,4 @@
+# file: E:\homework_accompany\client\src\api\websocket_client.py
+# hypothesis_version: 6.141.1
+
+['alert', 'child_status_change', 'child_username', 'connected', 'connecting', 'content', 'data', 'disconnected', 'failed', 'from_nickname', 'notification', 'parent_message', 'ping', 'pong', 'reconnecting', 'status', 'status_update', 'timestamp', 'type', 'user_id', 'ws://localhost:8000', '✓ WebSocket连接已关闭', '✓ 重连成功', '✗ WebSocket连接已关闭', '✗ 心跳超时，连接可能已断开', '家长', '心跳任务已取消', '接收任务已取消', '重连失败，请检查网络连接']

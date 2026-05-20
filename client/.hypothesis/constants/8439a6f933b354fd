@@ -1,0 +1,4 @@
+# file: E:\homework_accompany\client\src\data\session_manager.py
+# hypothesis_version: 6.141.1
+
+['completed', 'duration', 'end_time', 'event_type', 'events', 'focus_score', 'local_session_id', 'low', 'metadata', 'session_id', 'sessions', 'severity', 'start_time', 'timestamp', '没有活动的学习会话']

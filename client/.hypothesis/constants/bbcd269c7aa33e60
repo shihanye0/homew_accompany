@@ -1,0 +1,4 @@
+# file: E:\homework_accompany\client\src\ui\components\camera_widget.py
+# hypothesis_version: 6.141.1
+
+[1.0, 100, 480, 640, '_graph is None', 'alert_message', 'events', 'face_complete', 'face_completeness', 'face_incomplete', 'focus_score', 'hands_results', 'head_down', 'is_alert', 'laying', 'leave_seat', 'phone_usage', 'pose_landmarks', 'pose_results', 'status', 'status_text', 'type', '⚠ TTS语音引擎不可用', '✓ TTS语音引擎初始化完成', '✓ 专注度分析器初始化完成', '✓ 专注度分析器已清理', '✓ 姿态检测器初始化完成', '✓ 姿态检测器已关闭', '✓ 检测器重新初始化成功', '检测到离开座位', '正在关闭姿态检测器...', '正在初始化TTS语音引擎...', '正在初始化专注度分析器...', '正在初始化姿态检测器...', '请不要趴在桌子上', '请专心学习，不要玩手机', '请抬起头，保持正确坐姿']

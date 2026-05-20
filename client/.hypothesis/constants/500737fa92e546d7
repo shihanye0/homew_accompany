@@ -1,0 +1,4 @@
+# file: E:\homework_accompany\client\src\ui\components\message_panel.py
+# hypothesis_version: 6.141.1
+
+[30000, '#f8f9fa', '#fff3cd', 'content', 'from_nickname', 'is_read', 'message_id', 'message_ids', 'received_at', 'refresh_timer', 'timestamp', '● 未读', '✓ 全部已读', '✓ 已读', '成功', '提示', '新消息', '暂无消息', '未知', '未知时间', '未读: 0', '没有未读消息', '错误', '💌 家长消息', '🔄 刷新']

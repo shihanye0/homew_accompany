@@ -1,0 +1,4 @@
+# file: E:\homework_accompany\client\src\api\..\alerts\sound_player.py
+# hypothesis_version: 6.141.1
+
+[0.0, 0.5, 1.0, '\n测试播放...', '=', '__main__', 'alert_high.wav', 'alert_low.wav', 'alert_medium.wav', 'assets', 'error', 'error.wav', 'high', 'low', 'medium', 'pygame未安装，声音提醒功能不可用', 'sounds', 'success', 'success.wav', '⚠ 没有可用的声音文件', '✓ 声音播放器初始化成功', '✓ 测试完成', '✗ 声音播放器不可用', '声音播放器测试']

@@ -1,0 +1,4 @@
+# file: E:\homework_accompany\client\src\core\pose_detector.py
+# hypothesis_version: 6.141.1
+
+[-63.6, -43.3, -28.9, -26.0, -24.1, -12.5, 0.0, 0.05, 0.15, 0.3, 0.5, 1.67, 10.0, 28.9, 30.0, 32.7, 43.3, 50.0, 80.0, 100.0, 100, 128, 152, 200, 255, 263, 291, ', ', 'average', 'count', 'duration', 'events', 'face', 'face_landmarks', 'face_mesh', 'hands', 'hands_landmarks', 'hands_results', 'head_down', 'high', 'is_alert', 'laying', 'leave_seat', 'look_around', 'low', 'max', 'medium', 'min', 'phone_usage', 'pose', 'pose_landmarks', 'pose_results', 'severity', 'status', 'status_text', 'type', '低头', '向右张望', '向左张望', '抬头看远', '摸头/揉眼', '正常', '疑似玩手机', '疑似离座', '离座', '站立', '视线离开作业', '趴桌']

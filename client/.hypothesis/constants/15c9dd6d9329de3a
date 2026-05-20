@@ -1,0 +1,4 @@
+# file: E:\homework_accompany\client\src\data\data_backup.py
+# hypothesis_version: 6.141.1
+
+[1024, '%Y%m%d_%H%M%S', 'auto', 'backup_date', 'backup_path', 'backup_time', 'backup_type', 'backups', 'db_size', 'description', 'exists', 'file_path', 'file_size', 'file_size_mb', 'id', 'manual', 'metadata.json', 'r', 'user_id', 'utf-8', 'w', '自动备份']

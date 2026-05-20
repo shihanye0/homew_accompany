@@ -1,0 +1,4 @@
+# file: E:\homework_accompany\client\src\api\http_client.py
+# hypothesis_version: 6.141.1
+
+[400, '/api/v1/auth/me', 'Authorization', 'Content-Type', 'GET', 'POST', 'PUT', 'access_token', 'application/json', 'nickname', 'password', 'phone', 'r', 'username', 'utf-8', 'w']

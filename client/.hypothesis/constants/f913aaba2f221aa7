@@ -1,0 +1,4 @@
+# file: E:\homework_accompany\client\src\utils\sliding_window.py
+# hypothesis_version: 6.141.1
+
+[0.0, 1.0, 100.0, 'average', 'count', 'good_duration', 'max', 'min', 'ratio', 'sum', 'total_duration', 'window_size']

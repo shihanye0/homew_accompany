@@ -1,0 +1,4 @@
+# file: E:\homework_accompany\client\src\api\..\alerts\alert_manager.py
+# hypothesis_version: 6.141.1
+
+[45.5, 100, 300, 600, 1800, '\n✓ 所有测试完成', '\n【测试1: 姿态提醒】', '\n【测试2: 专注度提醒】', '\n【测试3: 健康提醒】', '\n【测试4: 系统提醒】', '\n【测试5: 提醒历史】', '=', '__main__', 'alert_type', 'content', 'focus', 'head_down', 'health', 'high', 'is_read', 'laying', 'leaving', 'looking_around', 'low', 'medium', 'methods', 'notification', 'phone', 'popup', 'posture', 'priority', 'sound', 'system', 'timestamp', 'user_id', 'voice', '专注度提醒', '健康提醒', '姿态提醒', '已学习1小时，建议休息5分钟', '当前处于免打扰时段，跳过提醒', '提醒', '提醒历史已清空', '提醒管理器测试', '数据同步完成', '检测到东张西望，请集中注意力', '检测到低头，请抬起头部保持正确坐姿', '检测到使用手机，请专心学习', '检测到离开座位', '检测到趴桌，请坐直身体', '系统提醒', '请保持良好的学习姿态']

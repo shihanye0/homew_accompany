@@ -1,0 +1,4 @@
+# file: E:\homework_accompany\client\src\ui\utils\theme_manager.py
+# hypothesis_version: 6.141.1
+
+['#000000', '#00000040', '#00000073', '#096dd9', '#0c5aa6', '#177ddc', '#1890ff', '#1f1f1f', '#2a2a2a', '#3c9ae8', '#40a9ff', '#434343', '#52c41a', '#595959', '#73d13d', '#8c8c8c', '#bfbfbf', '#d9d9d9', '#faad14', '#fafafa', '#ff4d4f', '#ff7875', '#ffc53d', '#ffffff', '#ffffff40', '#ffffffa6', 'HomeworkAccompany', 'ThemePreferences', 'background', 'border', 'button_text', 'current_theme', 'dark', 'default', 'disabled', 'error', 'info', 'input_bg', 'lg', 'light', 'md', 'monospace', 'primary', 'primary_active', 'primary_hover', 'scrollbar', 'scrollbar_hover', 'sm', 'success', 'surface', 'text', 'text_disabled', 'text_secondary', 'warning', 'xl', 'xs']

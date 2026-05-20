@@ -1,0 +1,4 @@
+# file: E:\homework_accompany\client\src\ui\utils\responsive_layout.py
+# hypothesis_version: 6.141.1
+
+[0.9, 0.95, 1.0, 1.1, 100, 1023, 1024, 1439, 1440, 1919, 1920, 'columns', 'compact', 'desktop', 'font_scale', 'mobile', 'none', 'responsive_config', 'spacing', 'tablet', 'wide']

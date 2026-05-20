@@ -1,0 +1,4 @@
+# file: E:\homework_accompany\client\src\api\data_sync.py
+# hypothesis_version: 6.141.1
+
+[100, '..', '8.8.8.8', 'duration', 'end_time', 'error', 'event_type', 'events', 'failed', 'focus_records', 'focus_score', 'id', 'is_syncing', 'last_sync_time', 'local_session_id', 'message', 'network_available', 'session_id', 'sessions', 'severity', 'skipped', 'start_time', 'status', 'success', 'synced', 'timestamp', 'total', 'unsynced_data', 'user_id', '同步正在进行中', '同步正在进行中，跳过本次同步', '本地数据库未初始化', '没有需要同步的专注度记录', '没有需要同步的事件数据', '没有需要同步的会话数据', '网络不可用', '网络不可用，跳过同步']

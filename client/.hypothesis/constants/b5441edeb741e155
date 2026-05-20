@@ -1,0 +1,4 @@
+# file: E:\homework_accompany\client\src\utils\settings_applier.py
+# hypothesis_version: 6.141.1
+
+[0.3, 0.8, 100, 1000, '\n✓ 测试完成', '\n【测试: 修改设置并自动应用】', '=', '__main__', 'always_on_top', 'detection_fps', 'focus_enabled', 'focus_interval', 'focus_threshold', 'font_size', 'health_interval', 'light', 'notification_enabled', 'opacity', 'popup_enabled', 'pose', 'posture_enabled', 'posture_interval', 'quiet_enabled', 'quiet_end', 'quiet_start', 'sound_enabled', 'sound_volume', 'theme', 'timer', 'tts_volume', 'voice_enabled', '✓ 所有设置已应用', '应用所有设置', '设置应用器测试']

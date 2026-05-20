@@ -1,0 +1,4 @@
+# file: E:\homework_accompany\client\src\data\data_cleaner.py
+# hypothesis_version: 6.141.1
+
+[1024, ',', '?', 'VACUUM', 'count', 'db_size', 'db_size_mb', 'deleted_events', 'deleted_focus', 'deleted_sessions', 'earliest', 'earliest_date', 'event_count', 'focus_count', 'id', 'latest', 'latest_date', 'sessions', 'synced', 'total', 'unsynced', '没有需要清理的数据']

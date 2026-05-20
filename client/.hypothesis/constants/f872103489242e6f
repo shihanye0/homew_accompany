@@ -1,0 +1,4 @@
+# file: E:\homework_accompany\client\src\utils\paths.py
+# hypothesis_version: 6.141.1
+
+['.homework_accompany', 'README.md', '__main__', 'cache', 'client', 'data', 'local.db', 'logs', 'token.json']

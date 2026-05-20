@@ -1,0 +1,4 @@
+# file: E:\homework_accompany\client\src\ui\animations\animation_config.py
+# hypothesis_version: 6.141.1
+
+[200, 300, 400, 'OutBack', 'OutCubic', 'OutQuart', 'fade', 'scale', 'slide']
