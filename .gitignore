@@ -34,6 +34,7 @@ Thumbs.db
 
 # Client build
 client/dist/
+client/发布/
 
 # Partial downloads
 *.partial
